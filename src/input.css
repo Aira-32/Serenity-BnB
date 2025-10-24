@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* font and colors */
+@theme{
+    --color-deep-navy: #1D3557;     /* Primary - Hero, Navbar, Headings */
+    --color-sky-mist: #457B9D;      /* Secondary - Accents, Hover states */
+    --color-warm-rose: #E63946;     /* Call-to-action - Buttons/Active links */
+    --color-soft-ivory: #F1FAEE;    /* Background for sections and content blocks */
+    --color-charcoal-gray: #343A40; /* Global text, Footer background */
+}
+
+
+@layer base{
+
+}
